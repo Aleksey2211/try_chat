@@ -17,7 +17,10 @@ async def show_page() -> dict:
             'image_url': "http://127.0.0.1:8000/static/imagetwo.jpg",
             'text_url': "http://127.0.0.1:8000/static/index.html"
     }
-
+@check_app.get('/see')
+async def show_new() -> dict:
+    return {'massege' : "slowpotch"
+    }
 
 
 if __name__ == "__main__":
